@@ -1,0 +1,1 @@
+103 checks passed; distances 532.26 / 502.02 / 470.12; annealing 7.84 ms; unserved 0

@@ -1,0 +1,7 @@
+build/
+*.class
+.idea/
+*.iml
+
+last-run.log
+diagnostico.txt
